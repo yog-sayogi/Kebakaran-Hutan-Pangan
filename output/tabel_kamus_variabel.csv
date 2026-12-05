@@ -1,0 +1,19 @@
+variabel,definisi,sumber,satuan,di_file_csv,periode,persen_kosong
+kode_bps,Kode provinsi BPS,BPS,kode,ya,2011–2024,0.0
+provinsi,"Nama provinsi (33 unit, batas 2011)",BPS,teks,ya,2011–2024,0.0
+tahun,Tahun kalender,–,tahun,ya,2011–2024,0.0
+titik_panas,"Jumlah titik panas vegetasi (type 0), keyakinan ≥ 30",NASA FIRMS MODIS C6.1,titik/tahun,ya,2011–2024,0.0
+titik_panas_conf80,"Idem, keyakinan ≥ 80",NASA FIRMS,titik/tahun,ya,2011–2024,0.0
+titik_panas_julokt,"Idem, hanya Juli–Oktober",NASA FIRMS,titik/tahun,ya,2011–2024,0.0
+luas_km2,Luas daratan provinsi,GADM 4.1,km²,ya,2011–2024,0.0
+pdrb_pertanian,"PDRB kategori A (pertanian, kehutanan, perikanan), ADHK 2010",BPS,miliar Rp,ya,2011–2024,0.0
+pdrb_pangan,"PDRB subkategori tanaman pangan, ADHK 2010",BPS,miliar Rp,ya,2011–2024,0.0
+pdrb_kebun,"PDRB subkategori tanaman perkebunan, ADHK 2010",BPS,miliar Rp,ya,2011–2024,3.0
+pdrb_hutan,"PDRB kehutanan dan penebangan kayu, ADHK 2010",BPS,miliar Rp,ya,2011–2024,3.0
+g_pangan,Pertumbuhan riil PDRB tanaman pangan,dihitung (Langkah 4),% per tahun,tidak,2012–2024,7.1
+g_pertanian,Pertumbuhan riil PDRB pertanian,dihitung (Langkah 4),% per tahun,tidak,2012–2024,7.1
+g_kebun,Pertumbuhan riil PDRB perkebunan,dihitung (Langkah 4),% per tahun,tidak,2012–2024,10.0
+ln_hs,ln(1 + titik_panas),dihitung (Langkah 4),log,tidak,2011–2024,0.0
+ln_hs_lag,ln_hs tahun lalu,dihitung (Langkah 4),log,tidak,2012–2024,7.1
+porsi_pangan,Porsi tanaman pangan dalam PDRB pertanian,dihitung (Langkah 4),%,tidak,2011–2024,0.0
+el_nino,"1 jika tahun 2015, 2019, 2023",dihitung (Langkah 4),dummy,tidak,2011–2024,0.0

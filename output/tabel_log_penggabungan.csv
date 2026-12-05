@@ -1,0 +1,11 @@
+tahap,jumlah_data,keterangan
+Titik panas: semua deteksi MODIS 2011–2024,769297,–
+Titik panas: hanya kebakaran vegetasi (type 0),716505,"buang gunung api, sumber panas tetap, lepas pantai"
+Titik panas: tingkat keyakinan ≥ 30,664720,buang deteksi keyakinan rendah
+Titik panas: masuk ke salah satu provinsi,664720,503 titik di pesisir dipasang ke provinsi terdekat (≤ 5 km)
+Titik panas: provinsi-tahun,462,33 provinsi × 14 tahun
+"PDRB: baris awal (38 nama provinsi, 3 edisi)",2120,–
+PDRB: setelah provinsi pemekaran digabung,1980,140 baris pemekaran dijumlahkan ke induk
+PDRB: setelah edisi lama dibuang,1848,tahun 2015 dan 2020; selisih rata-rata antar-edisi 0.16%
+PDRB: provinsi-tahun,462,33 provinsi × 14 tahun
+Gabungan titik panas × PDRB,462,"tidak cocok: 0 titik panas, 0 PDRB"

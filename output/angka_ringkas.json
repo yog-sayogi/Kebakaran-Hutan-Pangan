@@ -1,0 +1,67 @@
+{
+ "total_titik_panas": 664720,
+ "n_obs": 462,
+ "n_panel_pangan": 429,
+ "n_panel_kebun": 416,
+ "g1_share_elnino": 41.3,
+ "g1_2015": 149819,
+ "g1_min_tahun": 2022,
+ "g1_min": 8100,
+ "g1_rasio": 18.5,
+ "g2_share_top5": 61.0,
+ "g2_porsi_pangan": {
+  "lain": 22.7,
+  "top5": 7.7
+ },
+ "g2_sumsel_peringkat": 4,
+ "g2_sumsel_porsi": 14.9,
+ "g3": {
+  "pangan": {
+   "el_nino": 0.41,
+   "lainnya": 1.36
+  },
+  "pertanian": {
+   "el_nino": 2.99,
+   "lainnya": 3.18
+  },
+  "kebun": {
+   "el_nino": 3.89,
+   "lainnya": 4.51
+  }
+ },
+ "g4": {
+  "pangan": {
+   "slope": -0.78,
+   "r": -0.088,
+   "n": 429
+  },
+  "pertanian": {
+   "slope": -0.1,
+   "r": -0.033,
+   "n": 429
+  }
+ },
+ "g5": {
+  "g_pangan_elnino": 1.23,
+  "g_pangan_lain": 2.05,
+  "g_pangan_2015": 4.8,
+  "porsi_2011": 17.6,
+  "porsi_2024": 14.9,
+  "hs_2015": 22747,
+  "hs_2019": 10262,
+  "hs_2022": 333,
+  "hs_2023": 5859
+ },
+ "log": {
+  "Titik panas: semua deteksi MODIS 2011\u20132024": 769297,
+  "Titik panas: hanya kebakaran vegetasi (type 0)": 716505,
+  "Titik panas: tingkat keyakinan \u2265 30": 664720,
+  "Titik panas: masuk ke salah satu provinsi": 664720,
+  "Titik panas: provinsi-tahun": 462,
+  "PDRB: baris awal (38 nama provinsi, 3 edisi)": 2120,
+  "PDRB: setelah provinsi pemekaran digabung": 1980,
+  "PDRB: setelah edisi lama dibuang": 1848,
+  "PDRB: provinsi-tahun": 462,
+  "Gabungan titik panas \u00d7 PDRB": 462
+ }
+}
