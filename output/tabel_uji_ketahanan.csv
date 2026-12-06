@@ -1,0 +1,9 @@
+uji,ancaman,koefisien,galat_baku,p_value,n,efek_2x,kategori_awal
+Model utama,–,-0.823,0.451,0.069,429,-0.57,bertahan
+Titik panas keyakinan ≥ 80,kesalahan ukur,-0.528,0.328,0.108,429,-0.366,melemah
+Titik panas Juli–Oktober,kesalahan ukur,-0.485,0.349,0.166,429,-0.336,melemah
+Titik panas per 1.000 km²,kesalahan ukur,-0.868,0.486,0.075,429,-0.602,bertahan
+Tanpa tahun 2015,satu tahun ekstrem,-0.436,0.484,0.369,396,-0.302,melemah
+Tren linier per provinsi,variabel yang terlewat,-1.198,0.657,0.069,429,-0.83,bertahan
+Plasebo: titik panas tahun depan,sebab-akibat terbalik,0.695,0.536,0.196,396,0.482,bertahan (plasebo tidak nyata)
+"Wild cluster bootstrap (Webb, 4.999)",sedikit cluster (33 provinsi),-0.823,,0.08,429,-0.57,bertahan

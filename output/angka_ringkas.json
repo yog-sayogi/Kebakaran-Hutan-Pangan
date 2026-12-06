@@ -52,6 +52,61 @@
   "hs_2022": 333,
   "hs_2023": 5859
  },
+ "regresi": {
+  "koef": -0.8225314464854286,
+  "se": 0.45119755264144495,
+  "p": 0.06908542894751457,
+  "efek_2x": -0.57,
+  "rupiah_sumsel": -50.74709999999999
+ },
+ "uji": {
+  "Model utama": {
+   "koefisien": -0.823,
+   "p_value": 0.069,
+   "kategori_awal": "bertahan"
+  },
+  "Titik panas keyakinan \u2265 80": {
+   "koefisien": -0.528,
+   "p_value": 0.108,
+   "kategori_awal": "melemah"
+  },
+  "Titik panas Juli\u2013Oktober": {
+   "koefisien": -0.485,
+   "p_value": 0.166,
+   "kategori_awal": "melemah"
+  },
+  "Titik panas per 1.000 km\u00b2": {
+   "koefisien": -0.868,
+   "p_value": 0.075,
+   "kategori_awal": "bertahan"
+  },
+  "Tanpa tahun 2015": {
+   "koefisien": -0.436,
+   "p_value": 0.369,
+   "kategori_awal": "melemah"
+  },
+  "Tren linier per provinsi": {
+   "koefisien": -1.198,
+   "p_value": 0.069,
+   "kategori_awal": "bertahan"
+  },
+  "Plasebo: titik panas tahun depan": {
+   "koefisien": 0.695,
+   "p_value": 0.196,
+   "kategori_awal": "bertahan (plasebo tidak nyata)"
+  },
+  "Wild cluster bootstrap (Webb, 4.999)": {
+   "koefisien": -0.823,
+   "p_value": 0.08,
+   "kategori_awal": "bertahan"
+  }
+ },
+ "tanpa_satu_provinsi": {
+  "min": -1.08,
+  "prov_min": "Kalimantan Tengah",
+  "max": -0.661,
+  "prov_max": "Kepulauan Riau"
+ },
  "log": {
   "Titik panas: semua deteksi MODIS 2011\u20132024": 769297,
   "Titik panas: hanya kebakaran vegetasi (type 0)": 716505,

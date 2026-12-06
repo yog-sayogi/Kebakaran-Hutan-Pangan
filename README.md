@@ -2,7 +2,7 @@
 
 Yogi Sayogi Pamungkas (120720260063), Data Science untuk Ekonomi dan Bisnis.
 
-Notebook: Langkah 1–12 (penggabungan data sampai grafik).
+Notebook: Langkah 1–19 (data, gambaran data, regresi, uji ketahanan).
 
 | File | Isi |
 |---|---|
